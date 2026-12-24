@@ -4,8 +4,8 @@
 class Creem < Formula
   desc "Command-line interface for Creem"
   homepage "https://creem.io"
-  url "https://registry.npmjs.org/@creem_io/cli/-/cli-0.15.0.tgz"
-  sha256 "340c67fd36bfff0ff0c3acb053a12e7c62e63c3e82c1f390042aa6f433cfeeac"
+  url "https://registry.npmjs.org/@creem_io/cli/-/cli-0.18.0.tgz"
+  sha256 "c8975f5648426dfd7d20269950b0335f15309d95628b67d09499cbf7017bc762"
   license "MIT"
 
   depends_on "node@22"
